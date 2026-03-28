@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kịch Bản MC - Thi Thăng Cấp Đai Phật Quang Quyền</title>
+    <style>
+        :root {
+            --primary-color: #8B1515; /* Đỏ đô */
+            --secondary-color: #D4AF37; /* Vàng đồng */
+            --bg-color: #F9F7F1; /* Nền giấy trang nhã */
+            --text-color: #333333;
+            --mc-nam-color: #2980b9; /* Xanh lam cho giọng Nam */
+            --mc-nu-color: #c0392b; /* Đỏ gạch cho giọng Nữ */
+            --mc-both-color: #d35400; /* Cam sậm cho Đồng thanh */
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        /* Phần Header */
+        header {
+            background-color: var(--primary-color);
+            color: white;
+            text-align: center;
+            padding: 30px 20px;
+            border-bottom: 5px solid var(--secondary-color);
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.2em;
+            text-transform: uppercase;
+        }
+
+        header h2 {
+            margin: 10px 0 0 0;
+            font-size: 1.2em;
+            color: #f1c40f;
+            font-weight: normal;
+        }
+
+        .event-info {
+            font-size: 1.1em;
+            margin-top: 15px;
+            font-style: italic;
+        }
+
+        /* Container chính */
+        .container {
+            max-width: 900px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+
+        .section-title {
+            color: var(--primary-color);
+            border-bottom: 2px solid var(--secondary-color);
+            padding-bottom: 10px;
+            margin-top: 40px;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+            font-size: 1.5em;
+        }
+
+        /* Bảng thời gian */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background: white;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+            border-radius: 8px;
+            overflow: hidden;
+            margin-bottom: 30px;
+        }
+
+        th, td {
+            padding: 12px 15px;
+            border: 1px solid #ddd;
+        }
+
+        th {
+            background-color: #f1c40f;
+            color: var(--primary-color);
+            text-transform: uppercase;
+            font-weight: bold;
+        }
+
+        td:first-child {
+            font-weight: bold;
+            color: var(--primary-color);
+            text-align: center;
+            width: 120px;
+        }
+
+        tr:nth-child(even) { background-color: #fcfcfc; }
+        tr:hover { background-color: #f5f5f5; }
+
+        /* Kịch bản MC */
+        .script-container {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+        }
+
+        .mc-block {
+            display: flex;
+            margin-bottom: 20px;
+            padding-bottom: 20px;
+            border-bottom: 1px dashed #eee;
+        }
+
+        .mc-block:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+            padding-bottom: 0;
+        }
+
+        .speaker {
+            flex: 0 0 100px;
+            font-weight: bold;
+            font-size: 1.1em;
+            padding-right: 15px;
+        }
+
+        .content {
+            flex: 1;
+            font-size: 1.1em;
+            text-align: justify;
+        }
+
+        /* Màu sắc cho từng giọng đọc */
+        .mc-nam .speaker { color: var(--mc-nam-color); }
+        .mc-nu .speaker { color: var(--mc-nu-color); }
+        .mc-both .speaker { color: var(--mc-both-color); }
+        
+        .action-note {
+            font-weight: bold;
+            font-style: italic;
+            color: #7f8c8d;
+            background: #ecf0f1;
+            padding: 5px 10px;
+            border-radius: 5px;
+            display: inline-block;
+            margin-bottom: 10px;
+        }
+
+        /* Responsive */
+        @media screen and (max-width: 600px) {
+            .mc-block { flex-direction: column; }
+            .speaker { margin-bottom: 5px; border-bottom: 2px solid #eee; display: inline-block; padding-bottom: 3px;}
+            td:first-child { width: auto; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>CHƯƠNG TRÌNH THI THĂNG CẤP ĐAI</h1>
+        <h2>MÔN PHÁI PHẬT QUANG QUYỀN (Tháng 11 năm 2025)</h2>
+        <div class="event-info">
+            <p>🕒 <strong>Thời gian:</strong> 8h00 - 11h30, Sáng chủ nhật ngày 30/11/2025</p>
+            <p>📍 <strong>Địa điểm:</strong> Chùa Phật Quang, Chu Hải, Tân Hải, BR-VT</p>
+        </div>
+    </header>
+
+    <div class="container">
+        
+        <h3 class="section-title">NỘI DUNG CHƯƠNG TRÌNH</h3>
+        <table>
+            <thead>
+                <tr>
+                    <th>THỜI GIAN</th>
+                    <th>NỘI DUNG CHƯƠNG TRÌNH</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>7H00 - 7H30</td>
+                    <td>Tập trung ổn định, nộp lệ phí thi, nhận SBD và phổ biến chương trình thi</td>
+                </tr>
+                <tr>
+                    <td>7H30 - 7H35</td>
+                    <td>Nghi thức Môn phái: Đón tiếp Quý Thầy</td>
+                </tr>
+                <tr>
+                    <td>8H00 - 8H20</td>
+                    <td>Giới thiệu chương trình: Tuyên bố lý do, văn nghệ</td>
+                </tr>
+                <tr>
+                    <td>8H20 - 8H25</td>
+                    <td>Giới thiệu đại biểu: Thành viên ban tổ chức, ban giám khảo</td>
+                </tr>
+                <tr>
+                    <td>8H25 - 8H30</td>
+                    <td>Quý Thầy phát biểu</td>
+                </tr>
+                <tr>
+                    <td>8H30 - 11H00</td>
+                    <td>Thi (2 tiếng 30 phút)</td>
+                </tr>
+                <tr>
+                    <td>11H00 - 11H15</td>
+                    <td>Tổng hợp kết quả dự thi - Song song các tiết mục văn nghệ</td>
+                </tr>
+                <tr>
+                    <td>11H15 - 11H30</td>
+                    <td>Báo cáo về kết quả kỳ thi - Quý Thầy phát biểu</td>
+                </tr>
+                <tr>
+                    <td>11H30 - 12H00</td>
+                    <td>Trao bằng và đai cho huynh đệ</td>
+                </tr>
+                <tr>
+                    <td>12H00 - 12H15</td>
+                    <td>Kết thúc chương trình - Bái tổ, chụp ảnh lưu niệm và dùng cơm chay</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <h3 class="section-title">KỊCH BẢN MC</h3>
+        
+        <div class="script-container">
+            <h4>1. TUYÊN BỐ LÍ DO GIỚI THIỆU ĐẠI BIỂU</h4>
+            
+            <div class="action-note">Ổn định (Lời dẫn)</div>
+            <div class="mc-block mc-nu">
+                <div class="speaker">Nữ:</div>
+                <div class="content">
+                    Kính bạch trên Quý Thầy,<br>
+                    Kính thưa các huynh trưởng phụ trách, quý phụ huynh cùng toàn thể các em võ sinh. Chỉ ít phút nữa, chương trình Thi thăng cấp đai môn phái Phật Quang Quyền sẽ chính thức bắt đầu.<br>
+                    Chúng con xin trân trọng kính mời các cô bác phụ huynh và toàn thể võ sinh ổn định chỗ ngồi để chương trình thi được diễn ra nghiêm túc và đảm bảo thời gian.
+                </div>
+            </div>
+
+            <div class="action-note">2 MC ra sân chào</div>
+            <div class="mc-block mc-both">
+                <div class="speaker">Nam + Nữ:</div>
+                <div class="content">
+                    <strong>Nam Mô Bổn Sư Thích Ca Mâu Ni Phật !</strong>
+                </div>
+            </div>
+
+            <div class="mc-block mc-both">
+                <div class="speaker">Đồng thanh:</div>
+                <div class="content">
+                    <strong>Nam Mô Đệ Nhất Mật Hạnh La Hầu La Tôn Giả Thái Tổ Sư !</strong>
+                </div>
+            </div>
+
+            <div class="mc-block mc-nam">
+                <div class="speaker">Nam:</div>
+                <div class="content">
+                    Kính bạch trên Quý thầy, các cô bác và võ sinh, cho phép chúng con là ....................,
+                </div>
+            </div>
+
+            <div class="mc-block mc-nu">
+                <div class="speaker">Nữ:</div>
+                <div class="content">
+                    con là .................... - xin kính chào toàn thể Quý thầy, cô bác và Các võ sinh đã có mặt trong Kì thi thăng cấp đai lần III năm 2025 <strong>của Võ đường Trí Vũ</strong> ngày hôm nay !
+                </div>
+            </div>
+
+            <div class="action-note">Vào chương trình, tuyên bố lí do, giới thiệu đại biểu</div>
+            
+            <div class="mc-block mc-nam">
+                <div class="speaker">Nam:</div>
+                <div class="content">
+                    Kính thưa quý Thầy, quý phụ huynh và toàn thể các võ sinh.<br>
+                    Trong dòng chảy của thời đại hôm nay, không ít giá trị đạo đức truyền thống đang dần bị phai nhạt. Ở nhiều nơi, tinh thần <em>“tôn sư trọng đạo”</em> – vốn là cội nguồn của nếp học xưa – dường như đang bị xem nhẹ; chữ “Lễ” trong ứng xử học trò – thầy cô đôi khi đã không còn giữ được vẻ đẹp vốn có.
+                </div>
+            </div>
+
+            <div class="mc-block mc-nu">
+                <div class="speaker">Nữ:</div>
+                <div class="content">
+                    Giữa những đổi thay đó, võ đường lại trở thành nơi gìn giữ những giá trị nền tảng: tôn nghiêm – kỷ luật – lòng yêu nước và lòng dũng cảm. Ở đây, người thầy không chỉ truyền đòn thế, mà còn truyền khí phách, tâm đạo và nhân cách cho mỗi võ sinh. Ở đây, mỗi võ sinh không chỉ học cách ra đòn, mà còn học cách đứng thẳng làm người.
+                </div>
+            </div>
+
+            <div class="mc-block mc-nam">
+                <div class="speaker">Nam:</div>
+                <div class="content">
+                    Và để mở đầu chương trình thi thăng đai hôm nay là các tiết mục văn nghệ đặc sắc của các bạn Võ Sinh đang theo học tại các Võ Đường, CLB thuộc môn Phái PQQ.
+                </div>
+            </div>
+
+            <div class="mc-block mc-nu">
+                <div class="speaker">Nữ:</div>
+                <div class="content">
+                    Mở đầu là tiết mục đạt giải Quán Quân trong đêm tri ân Ngày nhà giáo 20-11 diễn tại tại Nhà Thi Đấu Quân Khu 7 vừa qua, tiết mục được mang tên <strong>“NHỮNG NGÔI SAO XA XÔI”</strong> do những bạn võ sinh đến từ <strong>Võ Đường Hồng Quang</strong> thành phố Hồ Chí Minh, xin cho 1 tràng pháo tay thật lớn để HOAN NGHÊNH....
+                </div>
+            </div>
+
+            <div class="mc-block mc-nam">
+                <div class="speaker">Nam:</div>
+                <div class="content">
+                    Dạ tất cả bạn võ sinh mình cho thêm một tràng pháo tay thật lớn nữa để chúc mừng cho tiết mục Võ nhạc đặc sắc vừa rồi được không ạ.<br>
+                    Tiếp theo là ca khúc Xuân chiến khu do HLV Lò Thị Lệ Trang trình bày… xin cho 1 tràng pháo tay cho bài hát Xuân Chiến Khu.<br>
+                    Cảm ơn giọng hát rất thánh thót đầy năng lượng của HLN Lò Thị Lệ Trang ạ.!xin 1 tràng pháo tay thật lớn để cảm ơn ca khúc vừa rồi ạ!!!
+                </div>
+            </div>
+
+            <div class="mc-block mc-nu">
+                <div class="speaker">Nữ:</div>
+                <div class="content">
+                    Và hôm nay, để đánh giá, ghi nhận hành trình rèn luyện, sự cố gắng và trưởng thành về cả võ thuật lẫn đạo đức, được sự cho phép của Hội đồng chưởng quản Môn phái Phật Quang Quyền, Võ đường Trí Vũ long trọng tổ chức <em>Kỳ thi Thăng cấp đai Sơ – Trung đẳng lần thứ III năm 2025</em>. Chương trình thi Thăng cấp đai Môn phái Phật Quang Quyền ngày hôm nay gồm có các nội dung sau:<br><br>
+                    1) Văn nghệ khai mạc, Tuyên bố lý do, Giới thiệu đại biểu, thành viên ban tổ chức, ban giám khảo<br>
+                    2) Lắng nghe Quý Thầy phát biểu động viên, sách tấn<br>
+                    3) Bắt đầu kỳ thi thăng cấp đai<br>
+                    4) Tổng hợp kết quả dự thi song song với các tiết mục Văn nghệ và võ thuật<br>
+                    5) Nghe lời nhận xét của Ban giám khảo, sự chỉ dạy, sách tấn của Quý thầy Chưởng Môn<br>
+                    6) Trao bằng và đổi đai, tặng quà thủ khoa các cấp đai<br>
+                    7) Kết thúc chương trình, Bái Tổ, Lễ thầy Chưởng Môn và chụp ảnh lưu niệm
+                </div>
+            </div>
+
+            <div class="mc-block mc-nam">
+                <div class="speaker">Nam:</div>
+                <div class="content">
+                    Đến tham dự và chứng minh cho kỳ thi ngày hôm nay, về phía đại biểu khách mời chúng con xin được trân trọng giới thiệu <span style="color:red; font-style:italic;">(Nam, Nữ thay nhau đọc)</span>
+                </div>
+            </div>
+
+            <hr style="border:0; border-top:1px solid #ccc; margin: 20px 0;">
+
+            <div class="mc-block mc-nam">
+                <div class="speaker">Nam:</div>
+                <div class="content">
+                    Về phía Quý Thầy trong Hội đồng Chưởng quản Môn phái, chúng con xin thành kính giới thiệu:<br>
+                    - <strong>Đại Đức Võ Sư</strong> Thích Nghiêm Giám - Chưởng môn Môn phái Phật Quang Quyền<br>
+                    - <strong>Đại Đức võ sư</strong> Thích Toàn Tĩnh, Trưởng ban chuyên môn Môn phái Phật Quang Quyền, Đường trưởng Võ Đường Trí Vũ<br>
+                    - <strong>Đại Đức</strong> Thích Pháp Tánh, Phó ban chuyên môn Môn Phái Phật Quang Quyền, phó Đường trưởng Võ Đường Trí Vũ<br>
+                    - Đại Đức Thích Pháp Diễn
+                </div>
+            </div>
+
+            <div class="mc-block mc-nu">
+                <div class="speaker">Nữ:</div>
+                <div class="content">
+                    Chúng con cũng xin trân trọng giới thiệu quý Võ Sư, Chuẩn Võ sư Huấn luyện viên trong Ban huấn luyện Môn phái:<br>
+                    *Chúng con xin trân trọng giới thiệu sự có mặt của<br>
+                    - Võ sư Đỗ Phú Tài, Đường trưởng Võ đường Hồng Quang – TP HCM<br>
+                    - Chuẩn Võ Sư Phạm Thái Trung, Phó chủ nhiệm Võ Đường Pháp Quang – TP HCM<br>
+                    - Chuẩn Võ Sư Nguyễn Thị Thương – Thư ký CLB Quân Khu 7 – TP HCM<br>
+                    - Chuẩn Võ Sư Trần Nhật An – BHL CLB Quân Khu 7 – TP HCM<br>
+                    - Chuẩn Võ Sư Nguyễn Huỳnh Bảo Ân – Chủ nhiệm CLB trường Đại Học Khoa Học Sức Khoẻ Đại Học Quốc Gia – TP HCM<br>
+                    - Chuẩn võ sư Nguyễn Tiến Vinh, Phó Chủ Nhiệm VĐ Hồng Quang – TP HCM<br>
+                    - HLV NGUYỄN THỊ KIỀU TIÊN – Chủ nhiệm CLB ................................ – TP HCM<br>
+                    - HLV Phạm Thị Kim Ngân – Chủ nhiệm CLB Đại học Ngân Hàng – Tp HCM<br>
+                    - HLV Võ Đức Công, BHL CLB Đại Học Ngân Hàng – TP HCM<br>
+                    - HLV Võ Thị Kim Uyên, HLV CLB Đăng Quang – TP HCM<br>
+                    - HLV Vương Ngọc Sơn, HLV CLB Định Quang – TP HCM<br>
+                    - HLV Võ Ngọc Bảo, Chủ nhiệm CLB Vũ Minh – Gia Lai.<br>
+                    - .....CÙNG HLV CÁC VÕ ĐƯỜNG, CLB, XIN TRÂN TRỌNG GIỚI THIỆU CHUNG
+                </div>
+            </div>
+            <h4 style="margin-top: 30px;">2. QUÝ THẦY PHÁT BIỂU ĐỘNG VIÊN, SÁCH TẤN</h4>
+            
+            <div class="mc-block mc-nam">
+                <div class="speaker">Nam:</div>
+                <div class="content">
+                    Trong hành trình rèn luyện võ thuật, lời dạy của bậc Thầy luôn là ngọn đèn soi đường cho học trò vững bước.<br>
+                    Sau đây, chúng con xin trân trọng kính mời <strong>Võ Sư Thích Toàn Tĩnh</strong> sẽ có đôi lời chia sẽ cho võ sinh chúng con lời động viên nhắc nhở trước giờ thi ạ.<br>
+                    Chúng con kính mời Quý Thầy.
+                </div>
+            </div>
+
+            <div class="action-note">*Thầy phát biểu*</div>
+
+            <div class="mc-block mc-nam">
+                <div class="speaker">Nam:</div>
+                <div class="content">
+                    Dạ chúng con xin thành kính tri ân và ghi nhớ những lời chỉ dạy của Quý Thầy ạ.
+                </div>
+            </div>
+
+            <h4 style="margin-top: 30px;">3. BẮT ĐẦU KÌ THI</h4>
+
+            <div class="mc-block mc-nu">
+                <div class="speaker">Nữ:</div>
+                <div class="content">
+                    Và ngay bây giờ, Kỳ thi thăng cấp đai Sơ đẳng, Trung đẳng lần thứ <strong style="color: red;">III</strong> năm 2025 – Võ đường Trí Vũ xin được chính thức <strong>bắt đầu !</strong><br>
+                    <em>Chúc toàn thể thí sinh bình tĩnh, tự tin, nhập tâm vào từng đòn thế và thăng hoa trong mỗi bài quyền.</em>
+                </div>
+            </div>
+
+            <div class="mc-block mc-nam">
+                <div class="speaker">Nam:</div>
+                <div class="content">
+                    Một lần nữa, xin chúc các thí sinh thực hiện thật tốt phần thi của mình và đạt kết quả cao.<br>
+                    <strong>Mời tất cả các thí sinh tập hợp theo sự hướng dẫn của các Ban tổ chức ạ.</strong>
+                </div>
+            </div>
+
+            <div class="action-note" style="color: #c0392b; background-color: #f9ebea;">
+                BHL phối hợp với MC sắp xếp các vị trí như kế hoạch.<br>
+                Thi xong ổn định lại vị trí để tới chương trình tiếp theo.
+            </div>
+
+            <h4 style="margin-top: 30px;">4. TỔNG HỢP ĐIỂM - VĂN NGHỆ - BIỂU DIỄN VÕ THUẬT</h4>
+
+            <div class="mc-block mc-nam">
+                <div class="speaker">Nam:</div>
+                <div class="content">
+                    Kính thưa Quý thầy, quý Phụ huynh, cùng toàn thể võ sinh, sau nhiều giờ làm việc nghiêm túc của ban giám khảo, tinh thần thi nỗ lực, quyết tâm của các võ sinh trong võ đường, đến giờ các nội dung thi thăng cấp đai của các võ sinh đã được hoàn thành.
+                </div>
+            </div>
+
+            <div class="mc-block mc-nu">
+                <div class="speaker">Nữ:</div>
+                <div class="content">
+                    Trong lúc đợi kết quả chấm thi được tổng hợp từ ban Thư ký, chúng con xin kính mời Quý Thầy, quý đại biểu cùng toàn thể võ sinh đến với những tiết mục văn nghệ và biểu diễn võ thuật đặc sắc do các võ sinh trong Võ đường Trí Vũ thể hiện.
+                </div>
+            </div>
+
+            <div class="mc-block mc-nu">
+                <div class="speaker">1. Nữ:</div>
+                <div class="content">
+                    Đầu tiên là ca khúc Từng Ngày Con Nhớ Phật. Do HLV Nguyễn Thị Kiều Tiên phụ trách CLB PQQ Quận 7 thành phố HCM trình bày, xin mời quý Thầy và hội chúng cùng thưởng thức.....<br>
+                    <span class="action-note" style="margin: 8px 0;">hát xong...</span><br>
+                    ...xin 1 tràng thật lớn cho giọng hát rất tuyệt vời và sâu lắng của HLV Kiều Tiên của chúng ta ạ.
+                </div>
+            </div>
+
+            <div class="mc-block mc-nam">
+                <div class="speaker">2. Nam:</div>
+                <div class="content">
+                    Tiếp theo chương trình, con xin kính mời quý phụ huynh và toàn thể các bạn võ sinh cùng đến với một tiết mục mang tinh thần trẻ trung – mạnh mẽ – giàu năng lượng của võ thuật tuổi trẻ - màn biểu diễn <strong>Võ nhạc</strong> do các võ sinh đến từ <strong>Võ Đường Trí Vũ</strong> thực hiện.
+                </div>
+            </div>
+
+            <div class="action-note">*Biểu diễn xong*</div>
+
+            <div class="mc-block mc-nu">
+                <div class="speaker">Nữ:</div>
+                <div class="content">
+                    <em>(hào hứng)</em><br>
+                    Các bạn nhỏ thấy màn biểu diễn vừa rồi có đặc sắc, có hấp dẫn ko ạ ?<br>
+                    Các em hãy cùng nhau tới các lớp võ trong khu vực của mình để tham gia tập luyện và được xem những tiết mục như vậy nhé.
+                </div>
+            </div>
+
+            <h4 style="margin-top: 30px;">7. NHẬN XÉT CỦA BAN GIÁM KHẢO, NGHE LỜI CHỈ DẠY, SÁCH TẤN CỦA QUÝ THẦY, ĐẠI BIỂU</h4>
+
+            <div class="mc-block mc-nam">
+                <div class="speaker">Nam:</div>
+                <div class="content">
+                    Kính thưa Quý thầy, quý phụ huynh và các võ sinh. Kì thi thăng cấp đai lần thứ nhất năm 2025 của Võ đường Trí Vũ đã đi được 3 phần tư chặng đường.<br>
+                    <span style="color: #c0392b; font-weight: bold;">Và ngay lúc này đây chúng con xin được kính mời Quý Thầy Chưởng Môn ( Đại Đức Võ Sư Thích Nghiêm Giám)</span> có đôi lời nhận xét, đánh giá về kỳ thi ạ. Chúng con xin trân trọng kính mời Quý thầy ạ.
+                </div>
+            </div>
+
+            <div class="action-note" style="color: #c0392b; background-color: #f9ebea;">----Quý thầy phát biểu xong ----</div>
+
+            <div class="mc-block mc-nu">
+                <div class="speaker">Nữ:</div>
+                <div class="content">
+                    Dạ chúng con xin thành kính tri ân và ghi nhớ những lời dạy ý nghĩa của Quý thầy ạ !
+                </div>
+            </div>
+            <h4 style="margin-top: 30px;">8. TẶNG QUÀ</h4>
+
+            <div class="mc-block mc-nam">
+                <div class="speaker">Nam:</div>
+                <div class="content">
+                    Kính thưa Quý Thầy, quý đại biểu và các võ sinh, chúng con xin chúc mừng các thí sinh đã hoàn thành tốt và vượt qua Kỳ thi thăng cấp đai lần thứ III năm 2025 của Võ đường Trí Vũ.
+                </div>
+            </div>
+
+            <div class="action-note" style="color: #c0392b; background-color: #f9ebea;">
+                - THÔNG BÁO SƠ BỘ KẾT QUẢ KỲ THI lấy từ tổng hợp của ban thư kí (Bao nhiêu võ sinh dự thi, kết quả, tỉ lệ,....xong)<br>
+                <span style="color: #333;">Tổng số võ sinh tham dự:</span> ....................<br>
+                <span style="color: #333;">Tỉ lệ đỗ:</span> ....................
+            </div>
+
+            <div class="action-note" style="color: #c0392b; background-color: #f9ebea;">------( TRAO QUÀ CHO THỦ KHOA,)</div>
+
+            <div class="mc-block mc-nam">
+                <div class="speaker">Nam:</div>
+                <div class="content">
+                    Sau thời gian dài rèn luyện nghiêm túc, thể hiện tinh thần kỷ luật và khát vọng vươn lên, hôm nay, nhiều võ sinh đã xuất sắc đạt được <strong>thành tích cao nhất trong kỳ thi thăng cấp đai</strong>.<br>
+                    Sau đây, chúng con xin kính mời các võ sinh đã đạt <strong>điểm số Thủ khoa</strong> của các cấp đai lên nhận phần thưởng từ Ban Tổ chức. <em>(thay nhau đọc)</em>
+                </div>
+            </div>
+
+            <div class="mc-block mc-nu">
+                <div class="speaker">Nữ:</div>
+                <div class="content">
+                    Chúng con xin kính mời quý Thầy/ Võ sư/ Chuẩn võ sư/ HLV………. lên trao quà cho các Thủ khoa.<br><br>
+                    <em>(nói chậm rãi rõ ràng)</em> Xin chúc mừng các võ sinh – những người đã nỗ lực không ngừng, vượt qua chính mình để đạt được kết quả xứng đáng. Phần thưởng hôm nay không chỉ là niềm vui, mà còn là sự ghi nhận cho tinh thần tập luyện miệt mài, là món quà tinh thần mà chư Tổ và Quý Thầy gửi gắm, nhắc nhở mỗi người tiếp tục rèn luyện – giữ tâm trong, lòng bền, chí vững trên con đường võ học.
+                </div>
+            </div>
+
+            <div class="action-note" style="color: #c0392b; background-color: #f9ebea;">-------- TRAO ĐAI MANG ĐAI ----</div>
+
+            <div class="mc-block mc-nam">
+                <div class="speaker">Nam:</div>
+                <div class="content">
+                    Tiếp theo chương trình là phần trao đai mới các cấp đai cho các võ sinh, xin mời BHL và các võ sinh được thăng cấp đai mới lên thực hiện nghi lễ. <em>(mời thí sinh lên theo thứ tự đã được sắp xếp từ trước)</em>
+                </div>
+            </div>
+
+            <div class="action-note" style="color: #c0392b; background-color: #f9ebea;">
+                <strong>Nghi thức:</strong><br>
+                Lễ Tổ: các thí sinh chú ý: … Lễ Tổ… Lễ…<br>
+                Mời các võ sinh quỳ xuống xả đai xếp gọn lại và đặt xuống bên phải của mình.<br>
+                Xin mời các Võ Sư / Chuẩn Võ Sư/ Huấn Luyện Viên lên trao đai mới cho các thí sinh đã hoàn thành kỳ thi của mình<br>
+                <em>(Hướng về hình Thái Tổ Sư)</em><br>
+                Lễ Tổ… Lễ<br>
+                Mang đai:<br>
+                Lễ Tổ,<br>
+                Lễ Thầy Chưởng Môn,<br>
+                Lễ HLV,<br>
+                Lễ PH và<br>
+                HĐ lễ nhau
+            </div>
+
+            <div class="mc-block mc-nu">
+                <div class="speaker">Nữ:</div>
+                <div class="content">
+                    Xin được chúc mừng võ sinh và xin một tràng pháo tay thật lớn cho sự nỗ lực tinh tấn rèn luyện của các thí sinh trong thời gian qua ạ.
+                </div>
+            </div>
+
+            <h4 style="margin-top: 30px;">9. KẾT THÚC CHƯƠNG TRÌNH, LỄ THẦY CHƯỞNG MÔN, CHÀO ĐẠI BIỂU CHỤP ẢNH LƯU NIỆM</h4>
+
+            <div class="mc-block mc-nam">
+                <div class="speaker">Nam:</div>
+                <div class="content">
+                    Sau đây chúng ta sẽ đến với Nghi thức Lễ thầy Chưởng Môn ạ. Xin mời Võ Sư Đỗ Phú Tài sẽ điều phối các võ sinh thực hành nghi lễ ạ.
+                </div>
+            </div>
+
+            <div class="action-note" style="color: #c0392b; background-color: #f9ebea;">Huynh …… điều phối Lễ thầy Chưởng Môn…….xong</div>
+
+            <div class="mc-block mc-nu">
+                <div class="speaker">Nữ:</div>
+                <div class="content">
+                    Dạ kính thưa Quý Thầy, cô bác và võ sinh:<br>
+                    <div style="text-align: center; font-style: italic; color: var(--primary-color); margin: 15px 0; font-weight: bold;">
+                        "Đệ huynh hội ngộ tình thân<br>
+                        Hồng trần nguyện kết Phật ân cội nguồn"
+                    </div>
+                    Chúng con kính xin trên Chư Phật, Chư Tổ gia hộ cho Quý Thầy luôn pháp thể khinh an, thân tâm thường lạc, thuận duyên trên con đường hoằng dương Chánh Pháp.
+                </div>
+            </div>
+
+            <div class="mc-block mc-nam">
+                <div class="speaker">Nam:</div>
+                <div class="content">
+                    Ngày hôm nay diễn ra kì thi cũng là lúc võ sinh chúng con quây quần xum họp, cùng nhau giao lưu chia sẻ và gắn kết tình cảm giữa các Môn sinh, Võ sinh trong Môn phái “như con một Cha, là anh em một nhà”.<br><br>
+                    Xin chúc cho quý Võ Sư, Chuẩn Võ Sư, Môn sinh, Võ sinh luôn được nhiều sức khoẻ, nỗ lực trau dồi, rèn luyện, quyết tâm đoàn kết để cùng nhau làm rạng danh nền Võ thuật cổ truyền Việt Nam !
+                </div>
+            </div>
+
+            <div class="mc-block mc-nu">
+                <div class="speaker">Nữ:</div>
+                <div class="content">
+                    Và trước khi kết thúc chương trình, chúng con xin kính mời tất cả Quý Thầy, quý Võ Sư, HLV, quý Đại biểu khách mời và các võ sinh cùng di chuyển lên sân khấu để ghi lại những bức hình lưu niệm của Kì thi thăng cấp ngày hôm nay.
+                </div>
+            </div>
+
+            <div class="mc-block mc-both">
+                <div class="speaker">Nam + Nữ:</div>
+                <div class="content">
+                    <strong>Xin kính mời Quý thầy, quý đại biểu và võ sinh !</strong>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
